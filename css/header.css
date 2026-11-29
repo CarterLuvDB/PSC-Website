@@ -287,85 +287,118 @@
     background: #eef5ff;
 }
 
+
 /* =========================================
-   RESPONSIVE - MOBILE
+   MOBILE RESPONSIVE
    ========================================= */
 
 @media (max-width: 768px) {
 
-    .navigation {
-        padding: 9px 10px;
+    .topbar {
+        height: 68px;
+        padding: 8px 12px;
         box-sizing: border-box;
-        overflow-x: auto;
-        justify-content: flex-start;
-
-        /* Ẩn thanh cuộn nhưng vẫn cho phép vuốt */
-        scrollbar-width: none;
     }
 
-    .navigation::-webkit-scrollbar {
-        display: none;
+    .club-info {
+        gap: 9px;
+        min-width: 0;
     }
 
-    .menu {
-        width: max-content;
+    .club-info img {
+        width: 46px;
+        height: 46px;
         flex-shrink: 0;
-        gap: 2px;
-        padding: 5px;
-        border-radius: 25px;
     }
 
-    .menu a {
-        font-size: 13px;
-        padding: 9px 15px;
-        border-radius: 20px;
+    .club-main {
+        font-size: 17px;
+        line-height: 1.2;
         white-space: nowrap;
     }
 
-    .menu a.active {
-        font-size: 14px;
+    .club-sub {
+        font-size: 10px;
+        line-height: 1.2;
+        white-space: nowrap;
     }
 
-    .menu a.active:hover {
-        font-size: 14px;
-        padding: 9px 15px;
+    .top-actions {
+        gap: 7px;
+        flex-shrink: 0;
     }
 
-    .menu a:not(.active):hover {
-        font-size: 13px;
-        padding: 9px 15px;
+    .notification {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        font-size: 17px;
+    }
+
+    .account-button {
+        width: 40px;
+        min-width: 40px;
+        height: 40px;
+        padding: 0;
+        justify-content: center;
+        border-radius: 10px;
+    }
+
+    .account-info {
+        display: none;
+    }
+
+    .account-more {
+        margin: 0;
+        font-size: 18px;
+    }
+
+    .account-dropdown {
+        top: calc(100% + 7px);
+        right: 0;
+        min-width: 180px;
+        padding: 6px;
     }
 }
 
 
-/* Điện thoại nhỏ */
-
 @media (max-width: 480px) {
 
-    .navigation {
-        padding: 8px 7px;
+    .topbar {
+        height: 62px;
+        padding: 7px 10px;
     }
 
-    .menu {
-        padding: 4px;
+    .club-info {
+        gap: 7px;
     }
 
-    .menu a {
-        font-size: 12px;
-        padding: 8px 12px;
+    .club-info img {
+        width: 40px;
+        height: 40px;
     }
 
-    .menu a.active {
-        font-size: 13px;
+    .club-main {
+        font-size: 15px;
     }
 
-    .menu a.active:hover {
-        font-size: 13px;
-        padding: 8px 12px;
+    .club-sub {
+        font-size: 9px;
     }
 
-    .menu a:not(.active):hover {
-        font-size: 12px;
-        padding: 8px 12px;
+    .notification {
+        width: 37px;
+        height: 37px;
+        font-size: 16px;
+    }
+
+    .account-button {
+        width: 37px;
+        min-width: 37px;
+        height: 37px;
+    }
+
+    .account-more {
+        font-size: 17px;
     }
 }
