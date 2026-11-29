@@ -1017,3 +1017,44 @@ activateMembersTab(
 // ================================
 
 loadMembers();
+
+async function updateManageButton() {
+
+    const manageButton =
+        document.getElementById("manage-button");
+
+    if (!manageButton) return;
+
+    manageButton.style.display = "none";
+
+    const {
+        data: {
+            user
+        }
+    } = await membersSupabase.auth.getUser();
+
+    if (!user) return;
+
+    const {
+        data: profile,
+        error
+    } = await membersSupabase
+        .from("profiles")
+        .select("is_admin")
+        .eq("id", user.id)
+        .maybeSingle();
+
+    if (error) {
+        console.error(
+            "Không thể kiểm tra quyền Admin:",
+            error
+        );
+        return;
+    }
+
+    if (profile?.is_admin === true) {
+        manageButton.style.display = "block";
+    }
+}
+
+updateManageButton();

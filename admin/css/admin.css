@@ -1,0 +1,326 @@
+/* ========================================
+   PSC MANAGEMENT CENTER
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+
+    min-height: 100%;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: #f6f7f9;
+
+    color: #2d2022;
+}
+
+/* ========================================
+   MANAGEMENT HEADER
+======================================== */
+
+.management-header {
+    width: 100%;
+
+    min-height: 130px;
+
+    padding:
+        28px
+        40px
+        0;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 40px;
+
+    border-radius:
+        0
+        0
+        20px
+        20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #32141b 0%,
+            #4a1c25 55%,
+            #5a232c 100%
+        );
+
+    color: white;
+
+    box-shadow:
+        0 8px 24px
+        rgba(50, 20, 27, 0.18);
+}
+
+
+.management-brand {
+    padding-bottom: 25px;
+}
+
+
+.management-title {
+    font-size: 28px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+
+.management-subtitle {
+    margin-top: 7px;
+
+    font-size: 14px;
+
+    color: #e9d6d9;
+}
+
+
+/* ========================================
+   TABS IN HEADER
+======================================== */
+
+.management-tabs {
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: 30px;
+
+    height: 100%;
+}
+
+
+.management-tab {
+    position: relative;
+
+    height: 48px;
+
+    padding:
+        0
+        2px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #d9c3c7;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease;
+}
+
+
+.management-tab::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 3px;
+
+    border-radius:
+        3px
+        3px
+        0
+        0;
+
+    background: transparent;
+
+    transition:
+        background 0.2s ease;
+}
+
+
+.management-tab:hover {
+    color: #ffffff;
+}
+
+
+.management-tab.active {
+    color: #ffffff;
+}
+
+
+.management-tab.active::after {
+    background: #ff6b6b;
+}
+/* ========================================
+   MAIN
+======================================== */
+
+.management-main {
+    width: 100%;
+
+    padding:
+        22px
+        32px
+        36px;
+}
+
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.management-content {
+    width: 100%;
+
+    margin-top: 16px;
+}
+
+
+/* ========================================
+   PANEL
+======================================== */
+
+.management-panel {
+    display: none;
+
+    width: 100%;
+
+    min-height: 500px;
+
+    padding: 28px;
+
+    border:
+        1px solid
+        #eee5e7;
+
+    border-radius: 16px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 8px 24px
+        rgba(45, 32, 34, 0.07);
+}
+
+
+.management-panel.active {
+    display: block;
+}
+
+
+/* ========================================
+   PANEL HEADING
+======================================== */
+
+.panel-heading {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    width: 100%;
+
+    padding-bottom: 18px;
+
+    border-bottom:
+        1px solid
+        #eee5e7;
+}
+
+
+.panel-heading h1 {
+    margin: 0;
+
+    font-size: 21px;
+
+    font-weight: 700;
+
+    color: #32141b;
+}
+
+
+.panel-heading p {
+    margin:
+        7px
+        0
+        0;
+
+    font-size: 13px;
+
+    color: #786b6e;
+}
+
+
+/* ========================================
+   PANEL BODY
+======================================== */
+
+.panel-body {
+    width: 100%;
+
+    padding-top: 20px;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+
+    .management-header {
+        padding:
+            26px
+            22px
+            28px;
+    }
+
+
+    .management-title {
+        font-size: 23px;
+    }
+
+
+    .management-main {
+        padding:
+            16px
+            14px
+            24px;
+    }
+
+
+    .management-tabs {
+        flex-direction: column;
+    }
+
+
+    .management-tab {
+        flex: none;
+    }
+
+
+    .management-panel {
+        padding: 20px;
+
+        min-height: 400px;
+    }
+
+}

@@ -16,7 +16,12 @@
 
 .members-tab {
     border: none;
-    background: #ffe4e4;
+    background:  linear-gradient(
+            135deg,
+            #ff7c7c,
+            #ffa3a3,
+            #ffd8ef
+        );
 
     padding: 10px 18px;
 
@@ -30,16 +35,22 @@
 }
 
 .members-tab:hover {
-    background: #ffcaca;
+    background:   linear-gradient(
+            135deg,
+            #ff7c7c,
+            #ffa3a3,
+            #ffd8ef
+        );
     transform: translateY(-2px);
 }
 
 .members-tab.active {
-    background: linear-gradient(
+    background:
+        linear-gradient(
             135deg,
-            #ff5151,
-            #fd7e7e,
-            #ffcbe9
+            #8f1728,
+            #c92f45,
+            #ff5151
         );
     color: white;
     font-weight: 700;
@@ -214,11 +225,17 @@
 .members-container {
     width: 75%;
     padding: 25px;
-    border: 2px solid transparent;
+    border: 1px solid transparent;
     border-radius: 18px;
     background:
-        linear-gradient(rgb(250, 168, 168), rgb(255, 202, 79)) padding-box,
-        linear-gradient(90deg, white, white, white) border-box;
+        linear-gradient(
+            135deg,
+            #ff7c7c,
+            #ffa3a3,
+            #fbc4e4,
+            #ffa3a3
+        ) padding-box,
+        #ffa3a3 border-box;
 }
 
 .members-header {
@@ -263,14 +280,20 @@
 
     border: 1px solid #e0e0e0;
     border-radius: 18px;
-    background: white;
+        background: linear-gradient(
+            135deg,
+            #ff7c7c,
+            #ffa3a3,
+            #fbc4e4,
+            #ffa3a3
+        ),  #ffa3a3 border-box;
 }
 
 .filter-title {
     font-size: 20px;
     font-weight: 700;
     margin-bottom: 18px;
-    color :rgb(0, 0, 0)
+    color :rgb(255, 255, 255)
 }
 
 .filter-option {
@@ -299,13 +322,13 @@
 .filter-divider {
     width: 100%;
     height: 1px;
-    background: #909090;
+    background: #ffffff;
     margin: 18px 0;
 }
 
 .filter-result {
     font-size: 14px;
-    color: #777;
+    color: #ffffff;
     margin-bottom: 15px;
 }
 

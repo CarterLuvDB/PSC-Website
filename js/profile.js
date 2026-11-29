@@ -2095,7 +2095,79 @@ document.addEventListener(
                 openHelpPopup
             );
         }
+                // =========================
+        // SECURITY SETTINGS BUTTON
+        // =========================
 
+        const securityButton =
+            document.getElementById(
+                "profile-security-button"
+            );
+
+        const securityOverlay =
+            document.getElementById(
+                "security-overlay"
+            );
+
+        const securityClose =
+            document.getElementById(
+                "security-close"
+            );
+
+        if (
+            securityButton &&
+            securityOverlay
+        ) {
+
+            securityButton.addEventListener(
+                "click",
+                () => {
+
+                    securityOverlay.classList.add(
+                        "active"
+                    );
+
+                }
+            );
+        }
+
+        if (
+            securityClose &&
+            securityOverlay
+        ) {
+
+            securityClose.addEventListener(
+                "click",
+                () => {
+
+                    securityOverlay.classList.remove(
+                        "active"
+                    );
+
+                }
+            );
+        }
+
+        if (securityOverlay) {
+
+            securityOverlay.addEventListener(
+                "click",
+                event => {
+
+                    if (
+                        event.target ===
+                        securityOverlay
+                    ) {
+
+                        securityOverlay.classList.remove(
+                            "active"
+                        );
+
+                    }
+
+                }
+            );
+        }
     }
 );
 

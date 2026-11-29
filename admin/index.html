@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PSC · Management Center</title>
+
+
+    <!-- ========================================
+         SUPABASE
+    ========================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+    <!-- ========================================
+         ADMIN CSS
+    ========================================= -->
+
+    <link
+        rel="stylesheet"
+        href="css/admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================
+         MANAGEMENT HEADER
+    ========================================= -->
+
+    <header class="management-header">
+
+
+        <!-- ====================================
+             BRAND
+        ===================================== -->
+
+        <div class="management-brand">
+
+            <div class="management-title">
+                MANAGEMENT CENTER
+            </div>
+
+            <div class="management-subtitle">
+                Quản lí hệ thống PSC
+            </div>
+
+        </div>
+
+
+        <!-- ====================================
+             TABS
+        ===================================== -->
+
+        <nav
+            class="management-tabs"
+            id="management-tabs"
+        >
+
+            <button
+                class="management-tab active"
+                type="button"
+                data-tab="members"
+            >
+                Quản lí thành viên
+            </button>
+
+
+            <button
+                class="management-tab"
+                type="button"
+                data-tab="keys"
+            >
+                Quản lí Key
+            </button>
+
+        </nav>
+
+
+    </header>
+
+
+
+    <!-- ========================================
+         MAIN CONTENT
+    ========================================= -->
+
+    <main class="management-main">
+
+
+        <!-- ====================================
+             CONTENT
+        ===================================== -->
+
+        <section class="management-content">
+
+
+            <!-- ==================================
+                 MEMBERS
+            =================================== -->
+
+            <section
+                class="management-panel active"
+                id="members-panel"
+                data-panel="members"
+            >
+
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <h1>
+                            Quản lí thành viên
+                        </h1>
+
+                        <p>
+                            Quản lí thông tin và quyền của thành viên PSC.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="panel-body"
+                    id="members-content"
+                >
+
+                    <!--
+                        Nội dung quản lí thành viên
+                        sẽ được xây dựng sau.
+                    -->
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- ==================================
+                 KEYS
+            =================================== -->
+
+            <section
+                class="management-panel"
+                id="keys-panel"
+                data-panel="keys"
+            >
+
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <h1>
+                            Quản lí Key
+                        </h1>
+
+                        <p>
+                            Tạo và quản lí Key tham gia PSC.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="panel-body"
+                    id="keys-content"
+                >
+
+                    <!--
+                        Nội dung quản lí Key
+                        sẽ được xây dựng sau.
+                    -->
+
+                </div>
+
+
+            </section>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ========================================
+         ADMIN JS
+    ========================================= -->
+
+    <script src="js/admin.js"></script>
+
+
+</body>
+
+</html>

@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/members.css">
     <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="login code/security.css">
 </head>
 
 <body>
@@ -80,6 +81,15 @@
                     >
 
                         <button
+                            class="manage-account-button"
+                            id="manage-account-button"
+                            type="button"
+                            style="display: none;"
+                        >
+                            Quản lí
+                        </button>
+
+                        <button
                             class="logout-button"
                             id="logout-button"
                         >
@@ -101,7 +111,7 @@
             <div class="menu">
                 <a href="#" data-tab="home">Home</a>
                 <a href="#" class="active" data-tab="members">Members</a>
-                <a href="#" data-tab="checkin">Check-in</a>
+                <!--<a href="#" data-tab="checkin">Check-in</a> -->
                 <!-- <a href="#">Task</a> -->
                 <!--<a href="#">Resources</a> -->
                 <a href="#" data-tab="profile">Profile</a>
@@ -117,13 +127,284 @@
     <main>
         <section
             class="tab-content"
+            id="home-tab"
             data-tab-content="home"
         >
-            <div class="page">
-                <h1>Home</h1>
-                <p>Trang chủ PSC sẽ được xây dựng sau</p>
+            <div class="home-dashboard">
+
+                <!-- Welcome -->
+                <section class="home-welcome">
+                    <div class="home-welcome-content">
+                        <div class="home-welcome-title">
+                            Chào, <span id="home-user-name">Bạn</span> 👋
+                        </div>
+
+                        <div class="home-welcome-subtitle">
+                            Chào mừng bạn trở lại với PSC!
+                        </div>
+                    </div>
+
+                    <div class="home-welcome-decoration">
+                        PSC
+                    </div>
+                </section>
+
+
+                <!-- Dashboard grid -->
+                <div class="home-dashboard-grid">
+
+                    <!-- Quick statistics -->
+                    <section class="home-card home-statistics">
+                        <div class="home-card-header">
+                            <div class="home-card-title">
+                                <span class="home-card-icon">▥</span>
+                                <span>Thống kê nhanh</span>
+                            </div>
+
+                            <button class="home-card-link" type="button">
+                                Xem chi tiết →
+                            </button>
+                        </div>
+
+                        <div class="home-stats">
+                            <div class="home-stat-item">
+                                <div class="home-stat-icon">♟</div>
+                                <div class="home-stat-number">42</div>
+                                <div class="home-stat-label">
+                                    Thành viên
+                                </div>
+                            </div>
+
+                            <div class="home-stat-divider"></div>
+
+                            <div class="home-stat-item">
+                                <div class="home-stat-icon">★</div>
+                                <div class="home-stat-number">
+                                    Gen 6
+                                </div>
+                                <div class="home-stat-label">
+                                    Hiện tại
+                                </div>
+                            </div>
+
+                            <div class="home-stat-divider"></div>
+
+                            <div class="home-stat-item">
+                                <div class="home-stat-icon">✦</div>
+                                <div class="home-stat-number">
+                                    100%
+                                </div>
+                                <div class="home-stat-label">
+                                    Hoạt động tháng này
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+
+                    <!-- News -->
+                    <section class="home-card home-news">
+                        <div class="home-card-header">
+                            <div class="home-card-title">
+                                <span class="home-card-icon">◈</span>
+                                <span>Tin tức & Thông báo</span>
+                            </div>
+
+                            <button class="home-card-link" type="button">
+                                Xem tất cả →
+                            </button>
+                        </div>
+
+                        <div class="home-news-list">
+
+                            <article class="home-news-item">
+                                <div class="home-news-image"></div>
+
+                                <div class="home-news-content">
+                                    <span class="home-news-tag">
+                                        Thông báo
+                                    </span>
+
+                                    <div class="home-news-title">
+                                        Sinh hoạt CLB tháng 11
+                                    </div>
+
+                                    <div class="home-news-date">
+                                        18/11/2026
+                                    </div>
+                                </div>
+                            </article>
+
+
+                            <article class="home-news-item">
+                                <div class="home-news-image home-news-image-2"></div>
+
+                                <div class="home-news-content">
+                                    <span class="home-news-tag home-news-tag-blue">
+                                        Tin tức
+                                    </span>
+
+                                    <div class="home-news-title">
+                                        PSC tham gia hoạt động mới
+                                    </div>
+
+                                    <div class="home-news-date">
+                                        15/11/2026
+                                    </div>
+                                </div>
+                            </article>
+
+
+                            <article class="home-news-item">
+                                <div class="home-news-image home-news-image-3"></div>
+
+                                <div class="home-news-content">
+                                    <span class="home-news-tag">
+                                        Thông báo
+                                    </span>
+
+                                    <div class="home-news-title">
+                                        Lịch hoạt động tháng 12
+                                    </div>
+
+                                    <div class="home-news-date">
+                                        12/11/2026
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+                    </section>
+
+
+                    <!-- Upcoming activities -->
+                    <section class="home-card home-events">
+                        <div class="home-card-header">
+                            <div class="home-card-title">
+                                <span class="home-card-icon">▣</span>
+                                <span>Hoạt động sắp tới</span>
+                            </div>
+
+                            <button class="home-card-link" type="button">
+                                Xem chi tiết →
+                            </button>
+                        </div>
+
+                        <div class="home-events-list">
+
+                            <article class="home-event-item">
+                                <div class="home-event-date">
+                                    <span>Thg 11</span>
+                                    <strong>28</strong>
+                                </div>
+
+                                <div class="home-event-info">
+                                    <div class="home-event-name">
+                                        Sinh hoạt CLB
+                                    </div>
+
+                                    <div class="home-event-meta">
+                                        ◷ 19:00 · Phòng CLB
+                                    </div>
+                                </div>
+
+                                <span class="home-event-status">
+                                    Sắp diễn ra
+                                </span>
+                            </article>
+
+
+                            <article class="home-event-item">
+                                <div class="home-event-date">
+                                    <span>Thg 12</span>
+                                    <strong>02</strong>
+                                </div>
+
+                                <div class="home-event-info">
+                                    <div class="home-event-name">
+                                        Buổi training kỹ năng
+                                    </div>
+
+                                    <div class="home-event-meta">
+                                        ◷ 19:00 · Online
+                                    </div>
+                                </div>
+
+                                <span class="home-event-status home-event-status-blue">
+                                    Sắp tới
+                                </span>
+                            </article>
+
+
+                            <article class="home-event-item">
+                                <div class="home-event-date">
+                                    <span>Thg 12</span>
+                                    <strong>10</strong>
+                                </div>
+
+                                <div class="home-event-info">
+                                    <div class="home-event-name">
+                                        Cuộc thi PSC 2026
+                                    </div>
+
+                                    <div class="home-event-meta">
+                                        ◷ Cả ngày · Hội trường A
+                                    </div>
+                                </div>
+
+                                <span class="home-event-status home-event-status-blue">
+                                    Sắp tới
+                                </span>
+                            </article>
+
+                        </div>
+                    </section>
+
+
+                    <!-- PSC Highlights -->
+                    <section class="home-card home-highlights">
+                        <div class="home-card-header">
+                            <div class="home-card-title">
+                                <span class="home-card-icon">✦</span>
+                                <span>PSC Highlights</span>
+                            </div>
+
+                            <button class="home-card-link" type="button">
+                                Xem chi tiết →
+                            </button>
+                        </div>
+
+                        <div class="home-highlight-content">
+                            <div class="home-highlight-image">
+                                <div class="home-highlight-overlay">
+                                    <div class="home-highlight-badge">
+                                        🏆
+                                    </div>
+
+                                    <div class="home-highlight-title">
+                                        Khoảnh khắc nổi bật của PSC
+                                    </div>
+
+                                    <div class="home-highlight-subtitle">
+                                        Những hoạt động đáng nhớ của CLB
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="home-highlight-dots">
+                                <span class="active"></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+
             </div>
         </section>
+
     <section 
         class="tab-content active" 
         data-tab-content="members"
@@ -166,11 +447,6 @@
                         <input type="text" placeholder="Tìm kiếm thành viên...">
                         <button class="search-button">⌕</button>
                     </div>
-
-                    <button class="manage-button">
-                        Quản lí
-                    </button>
-
                 </div>
 
                 <!-- Danh sách thành viên -->
@@ -656,6 +932,173 @@
                         </div>
 
                     </div>
+
+                    
+                    <!-- SECURITY SETTINGS POPUP -->
+
+                    <div
+                        class="security-overlay"
+                        id="security-overlay"
+                    >
+
+                        <div
+                            class="security-popup"
+                            id="security-settings"
+                        >
+
+                            <div class="security-header">
+
+                                <div class="security-title">
+                                    Cài đặt bảo mật
+                                </div>
+
+                                <button
+                                    type="button"
+                                    class="security-close"
+                                    id="security-close"
+                                >
+                                    ×
+                                </button>
+
+                            </div>
+
+
+                            <!-- USERNAME -->
+
+                            <div class="security-username">
+
+                                <div class="security-username-row">
+
+                                    <span>
+                                        Username
+                                    </span>
+
+                                    <strong id="security-username">
+                                        @username
+                                    </strong>
+
+                                </div>
+
+                                <div class="security-account-note">
+                                    🔒 Username không thể thay đổi
+                                </div>
+
+                            </div>
+
+
+                            <!-- CHANGE PASSWORD -->
+
+                            <div class="security-password-section">
+
+                                <div class="security-field">
+
+                                    <label class="security-label">
+                                        Mật khẩu hiện tại
+                                    </label>
+
+                                    <div class="security-input-wrap">
+
+                                        <input
+                                            type="password"
+                                            id="security-current-password"
+                                            class="security-input"
+                                        >
+
+                                        <button
+                                            type="button"
+                                            class="security-password-toggle"
+                                            data-target="security-current-password"
+                                        >
+                                            <img
+                                                src="images/icon/hide.png"
+                                                alt=""
+                                            >
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="security-field">
+
+                                    <label class="security-label">
+                                        Mật khẩu mới
+                                    </label>
+
+                                    <div class="security-input-wrap">
+
+                                        <input
+                                            type="password"
+                                            id="security-new-password"
+                                            class="security-input"
+                                        >
+
+                                        <button
+                                            type="button"
+                                            class="security-password-toggle"
+                                            data-target="security-new-password"
+                                        >
+                                            <img
+                                                src="images/icon/hide.png"
+                                                alt=""
+                                            >
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="security-field">
+
+                                    <label class="security-label">
+                                        Xác nhận mật khẩu mới
+                                    </label>
+
+                                    <div class="security-input-wrap">
+
+                                        <input
+                                            type="password"
+                                            id="security-confirm-password"
+                                            class="security-input"
+                                        >
+
+                                        <button
+                                            type="button"
+                                            class="security-password-toggle"
+                                            data-target="security-confirm-password"
+                                        >
+                                            <img
+                                                src="images/icon/hide.png"
+                                                alt=""
+                                            >
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+
+                                <button
+                                    type="button"
+                                    class="security-submit"
+                                    id="security-change-password"
+                                >
+                                    Đổi mật khẩu
+                                </button>
+
+
+                                <div
+                                    class="security-message"
+                                    id="security-message"
+                                ></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
                 </section>
     </main>
 
@@ -664,6 +1107,7 @@
     <script src="js/members-data.js"></script>
     <script src="js/members.js"></script>
     <script src="js/profile.js"></script>
+    <script src="login code/security.js"></script>
 
 </body>
 </html>

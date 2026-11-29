@@ -170,7 +170,7 @@ document.addEventListener(
         await supabaseClient
           .from("profiles")
           .select(
-            "full_name, username"
+            "full_name, username, can_manage"
           )
           .eq(
             "id",
@@ -192,27 +192,61 @@ document.addEventListener(
       if (profile) {
 
         if (
-          accountFullName &&
-          profile.full_name
+            accountFullName &&
+            profile.full_name
         ) {
 
-          accountFullName.textContent =
-            profile.full_name;
+            accountFullName.textContent =
+                profile.full_name;
 
         }
 
 
         if (
-          accountUsername &&
-          profile.username
+            accountUsername &&
+            profile.username
         ) {
 
-          accountUsername.textContent =
-            `@${profile.username}`;
+            accountUsername.textContent =
+                `@${profile.username}`;
 
         }
 
-      }
+
+        // ================================
+        // QUẢN LÍ
+        // ================================
+
+        const manageAccountButton =
+            document.getElementById(
+                "manage-account-button"
+            );
+
+        if (
+            manageAccountButton &&
+            profile.can_manage === true
+        ) {
+
+            manageAccountButton.style.display =
+                "block";
+
+            manageAccountButton.addEventListener(
+                "click",
+                event => {
+
+                    event.stopPropagation();
+
+                    window.open(
+                        "admin/",
+                        "_blank"
+                    );
+
+                }
+            );
+
+        }
+
+    }
 
     }
 

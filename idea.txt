@@ -8,3 +8,31 @@ trong thành viên, có thành viên, group, data book
 Cách check-in : 
 	1. Đầu giờ tạo mã -> nhập mã -> check-in đầu giừ
 	2.giữa giờ và cuối giờ tương tự. Mã ngẫu nhiên.
+
+    1. Admin Management
+- Trang quản lí riêng cho Admin
+- Quản lí thành viên
+- Tạo Key
+- Gán Gen / Ban / Chức vụ cho Key
+- Quản lí Key
+2. Check-in
+- Đây vẫn là một trong 3 chức năng chính ngoài Home/Members/Profile mà mình đã định hướng từ trước.
+- Hiện tab mới có, chưa xây hệ thống thật.
+3. Database cho Home
+- Thống kê thành viên đang còn số mẫu.
+- Tin tức & thông báo đang là dữ liệu mẫu.
+- Hoạt động sắp tới đang là dữ liệu mẫu.
+- Highlights đang là UI mẫu.
+4. News / Announcement
+- Trang riêng để xem tin.
+- Sau này Admin đăng/sửa/xóa.
+5. Activities / Events
+- Quản lí các hoạt động của CLB.
+- Dữ liệu dùng cho Home và Check-in.
+6. Member profile khi click card
+- Ý tưởng này mình nhớ bạn đã nói từ trước.
+- Hiện popup thành viên có rồi, nhưng profile đầy đủ của một thành viên khác chưa làm.
+7. Avatar upload
+- Profile hiện có avatar nhưng chưa hoàn thiện hệ thống upload ảnh thật lên Storage.
+8. Notification
+- Icon 🔔 trên header đã có UI, nhưng chưa có hệ thống thông báo thật.
