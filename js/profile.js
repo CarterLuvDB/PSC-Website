@@ -811,9 +811,9 @@ window.openMemberProfile =
             const genderGen = [
                 member.gender,
                 member.gen
-                    ? `Gen ${member.gen}`
+                    ? member.gen
                     : ""
-            ]
+            ];
                 .filter(Boolean)
                 .join(" · ");
 
