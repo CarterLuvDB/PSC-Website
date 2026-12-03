@@ -218,7 +218,7 @@ function createMemberCard(member) {
 
                 <div class="member-generation">
 
-                    Gen ${member.generation ?? "—"}
+                    ${member.generation ?? "—"}
 
                 </div>
 
