@@ -97,7 +97,106 @@ async function logout() {
 document.documentElement.classList.add(
   "tab-loading"
 );
+    // ================================
+    // HOME - THỐNG KÊ NHANH
+    // ================================
 
+    async function loadHomeStatistics() {
+
+      const homeStats =
+        document.getElementById("home-stats");
+
+      if (!homeStats) {
+        return;
+      }
+
+      const {
+        data: members,
+        error
+      } =
+        await supabaseClient
+          .from("profile_directory")
+          .select("gen");
+
+      if (error) {
+
+        console.error(
+          "Lỗi lấy dữ liệu thống kê Home:",
+          error
+        );
+
+        homeStats.innerHTML = `
+          <div class="home-empty-state">
+            Đang cập nhật
+          </div>
+        `;
+
+        return;
+      }
+
+      const totalMembers =
+        members?.length || 0;
+
+      let currentGen = "—";
+
+const gens = (members || [])
+  .map(member => {
+    const match = String(member.gen || "").match(/\d+(?:\.\d+)?/);
+    return match ? Number(match[0]) : null;
+  })
+  .filter(gen => gen !== null);
+
+if (gens.length > 0) {
+  currentGen = `Gen ${Math.max(...gens)}`;
+}
+
+      // Sau này muốn thêm thống kê
+      // chỉ cần thêm object vào đây.
+      const statistics = [
+
+        {
+          icon: "♟",
+          number: totalMembers,
+          label: "Tổng thành viên"
+        },
+
+        {
+          icon: "★",
+          number: currentGen,
+          label: "Hiện tại"
+        }
+
+      ];
+
+      homeStats.innerHTML =
+        statistics.map(
+          (stat, index) => `
+
+            ${
+              index > 0
+                ? '<div class="home-stat-divider"></div>'
+                : ""
+            }
+
+            <div class="home-stat-item">
+
+              <div class="home-stat-icon">
+                ${stat.icon}
+              </div>
+
+              <div class="home-stat-number">
+                ${stat.number}
+              </div>
+
+              <div class="home-stat-label">
+                ${stat.label}
+              </div>
+
+            </div>
+
+          `
+        ).join("");
+    }
 
 document.addEventListener(
   "DOMContentLoaded",
@@ -113,7 +212,6 @@ document.addEventListener(
     if (!isLoggedIn) {
       return;
     }
-
 
     // ================================
     // USER ACCOUNT
@@ -188,6 +286,13 @@ document.addEventListener(
 
       }
 
+      
+      const homeUserName = document.getElementById("home-user-name");
+
+      if (homeUserName) {
+          homeUserName.textContent = profile.full_name || "Bạn";
+      }
+
 
       if (profile) {
 
@@ -249,7 +354,9 @@ document.addEventListener(
     }
 
     }
-
+    
+    // Load thống kê Home
+    loadHomeStatistics();
 
     // ================================
     // ACCOUNT MENU

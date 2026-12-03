@@ -230,10 +230,10 @@
     background:
         linear-gradient(
             135deg,
-            #ff7c7c,
-            #ffa3a3,
-            #fbc4e4,
-            #ffa3a3
+            #ff4242,
+            #ff7070,
+            #ffa5a5,
+            #ff8383
         ) padding-box,
         #ffa3a3 border-box;
 }
@@ -282,10 +282,10 @@
     border-radius: 18px;
         background: linear-gradient(
             135deg,
-            #ff7c7c,
-            #ffa3a3,
-            #fbc4e4,
-            #ffa3a3
+            #ff4242,
+            #ff7070,
+            #ffa5a5,
+            #ff8383
         ),  #ffa3a3 border-box;
 }
 
