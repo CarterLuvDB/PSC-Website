@@ -813,7 +813,7 @@ window.openMemberProfile =
                 member.gen
                     ? member.gen
                     : ""
-            ];
+            ]
                 .filter(Boolean)
                 .join(" · ");
 
